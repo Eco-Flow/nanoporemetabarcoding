@@ -126,8 +126,8 @@ The structure of the CSV should be as follows:
 
 ```
 id,tag_primer,sample
-fastq_id_1,<forward-primer-tag-id>_<forward-primer-tag-id>,sample1
-fastq_id_2,<forward-primer-tag-id>_<forward-primer-tag-id>,sample2
+fastq_id_1,<forward-primer-tag-id>_<reverse-primer-tag-id>,sample1
+fastq_id_2,<forward-primer-tag-id>_<reverse-primer-tag-id>,sample2
 ...
 ```
 
